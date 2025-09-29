@@ -1,0 +1,1 @@
+(()=>{"use strict";(0,window.wp.plugins.registerPlugin)("mycred-woocommerce-plus",{render:()=>{},scope:"woocommerce-checkout"})})();

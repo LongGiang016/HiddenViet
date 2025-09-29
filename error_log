@@ -1,0 +1,416 @@
+[27-Jul-2025 03:33:46 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[27-Jul-2025 03:33:46 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_value FROM w_options WHERE option_name = 'wc_pending_batch_processes' LIMIT 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->get_enqueued_processors, get_option
+[29-Jul-2025 02:56:44 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 02:56:46 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 02:56:47 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 02:56:47 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 02:56:48 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 02:56:48 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 02:56:48 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 02:56:48 UTC] RedisException: Connection refused in /home/xybguefehosting/public_html/src/wp-content/object-cache.php:736
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(736): Redis->connect()
+#1 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(536): WP_Object_Cache->connect_using_phpredis()
+#2 /home/xybguefehosting/public_html/src/wp-content/object-cache.php(256): WP_Object_Cache->__construct()
+#3 /home/xybguefehosting/public_html/src/wp-includes/load.php(893): wp_cache_init()
+#4 /home/xybguefehosting/public_html/src/wp-settings.php(147): wp_start_object_cache()
+#5 /home/xybguefehosting/public_html/src/wp-config.php(15): require_once('/home/xybguefeh...')
+#6 /home/xybguefehosting/public_html/src/wp-load.php(50): require_once('/home/xybguefeh...')
+#7 /home/xybguefehosting/public_html/src/wp-blog-header.php(13): require_once('/home/xybguefeh...')
+#8 /home/xybguefehosting/public_html/index.php(17): require('/home/xybguefeh...')
+#9 {main}
+[29-Jul-2025 05:24:49 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[29-Jul-2025 05:24:49 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_value FROM w_options WHERE option_name = 'wc_pending_batch_processes' LIMIT 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->get_enqueued_processors, get_option
+[29-Jul-2025 12:04:54 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[29-Jul-2025 12:04:54 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_value FROM w_options WHERE option_name = 'wc_pending_batch_processes' LIMIT 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->get_enqueued_processors, get_option
+[29-Jul-2025 23:01:41 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[31-Jul-2025 04:06:16 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[31-Jul-2025 04:06:16 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[31-Jul-2025 04:53:06 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[01-Aug-2025 08:19:51 UTC] WordPress database error Unknown column 'meta_id' in 'SELECT' for query SELECT meta_id, meta_value FROM w_usermeta WHERE post_id = 15 AND meta_key LIKE 'rank\\_math\\_schema%' made by require('wp-blog-header.php'), wp, WP->main, WP->parse_request, do_action_ref_array('parse_request'), WP_Hook->do_action, WP_Hook->apply_filters, rest_api_loaded, WP_REST_Server->serve_request, WP_REST_Server->dispatch, WP_REST_Server->respond_to_request, RankMath\Rest\Shared->update_metadata, RankMath\Schema\DB::get_schemas, RankMath\Admin\Database\Query_Builder->get, RankMath\Admin\Database\Query_Builder->get_results, RankMath\Admin\Database\Query_Builder->run
+[02-Aug-2025 23:05:19 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[02-Aug-2025 23:05:19 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_value FROM w_options WHERE option_name = 'wc_pending_batch_processes' LIMIT 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->get_enqueued_processors, get_option
+[03-Aug-2025 01:19:40 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[03-Aug-2025 01:19:40 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_value FROM w_options WHERE option_name = 'wc_pending_batch_processes' LIMIT 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->get_enqueued_processors, get_option
+[04-Aug-2025 02:21:32 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 02:21:32 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 02:22:15 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 02:22:15 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 02:22:18 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 02:22:18 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 08:10:35 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 08:10:35 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:05:39 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:05:39 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:10:29 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:10:29 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:11:52 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:11:52 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:12:44 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:12:44 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:13:17 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:13:17 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:17:06 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:17:06 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:17:21 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:17:21 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:17:24 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 10:17:24 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[04-Aug-2025 17:24:51 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[04-Aug-2025 17:24:51 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_value FROM w_options WHERE option_name = 'wc_pending_batch_processes' LIMIT 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->get_enqueued_processors, get_option
+[05-Aug-2025 17:53:57 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[05-Aug-2025 17:53:57 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT option_value FROM w_options WHERE option_name = 'wc_pending_batch_processes' LIMIT 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->get_enqueued_processors, get_option
+[06-Aug-2025 06:40:48 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[06-Aug-2025 10:05:41 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[06-Aug-2025 23:33:47 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[07-Aug-2025 15:48:38 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[15-Aug-2025 00:34:26 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[15-Aug-2025 00:34:26 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[15-Aug-2025 00:34:26 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[15-Aug-2025 16:20:42 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[18-Aug-2025 02:15:15 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[19-Aug-2025 03:18:01 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:18:01 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:18:10 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:18:10 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:19:46 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:19:46 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:20:41 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:20:41 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:20:50 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:20:50 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:22:02 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:22:02 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:22:09 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:22:09 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:22:38 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[19-Aug-2025 03:22:38 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[20-Aug-2025 01:38:23 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
+[20-Aug-2025 03:41:09 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[20-Aug-2025 03:41:09 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[20-Aug-2025 03:41:12 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[20-Aug-2025 03:41:12 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[20-Aug-2025 14:01:37 UTC] RedisException: protocol error, got '7' as reply type byte
+ in /home/xybguefehosting/public_html/src/wp-content/plugins/redis-cache/includes/class-metrics.php:216
+Stack trace:
+#0 /home/xybguefehosting/public_html/src/wp-content/plugins/redis-cache/includes/class-metrics.php(216): Redis->zAdd()
+#1 /home/xybguefehosting/public_html/src/wp-content/plugins/redis-cache/includes/class-metrics.php(138): Rhubarb\RedisCache\Metrics->save()
+#2 /home/xybguefehosting/public_html/src/wp-includes/class-wp-hook.php(324): Rhubarb\RedisCache\Metrics::record()
+#3 /home/xybguefehosting/public_html/src/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#4 /home/xybguefehosting/public_html/src/wp-includes/plugin.php(517): WP_Hook->do_action()
+#5 /home/xybguefehosting/public_html/src/wp-includes/load.php(1304): do_action()
+#6 [internal function]: shutdown_action_hook()
+#7 {main}
+[26-Aug-2025 07:44:33 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[26-Aug-2025 07:44:33 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[26-Aug-2025 07:44:45 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[26-Aug-2025 07:44:45 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[26-Aug-2025 08:01:45 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[26-Aug-2025 08:01:45 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[26-Aug-2025 08:01:50 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[26-Aug-2025 08:01:50 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[27-Aug-2025 00:14:51 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[27-Aug-2025 00:14:51 UTC] Exception caught in get_wishlist. Invalid wishlist.. Args: Array
+(
+    [0] => gif;base64,R0lGODlhAQABAIAAAAAAAP
+)
+..
+[27-Aug-2025 07:44:38 UTC] WordPress database error Unknown column 'meta_id' in 'SELECT' for query SELECT meta_id, meta_value FROM w_usermeta WHERE post_id = 20 AND meta_key LIKE 'rank\\_math\\_schema%' made by require('wp-blog-header.php'), wp, WP->main, WP->parse_request, do_action_ref_array('parse_request'), WP_Hook->do_action, WP_Hook->apply_filters, rest_api_loaded, WP_REST_Server->serve_request, WP_REST_Server->dispatch, WP_REST_Server->respond_to_request, RankMath\Rest\Shared->update_metadata, RankMath\Schema\DB::get_schemas, RankMath\Admin\Database\Query_Builder->get, RankMath\Admin\Database\Query_Builder->get_results, RankMath\Admin\Database\Query_Builder->run
+[27-Aug-2025 10:40:43 UTC] WordPress database error Commands out of sync; you can't run this command now for query SELECT a.action_id FROM w_actionscheduler_actions a WHERE 1=1 AND a.hook='wc_schedule_pending_batch_processes' AND a.status IN ('in-progress', 'pending') LIMIT 0, 1 made by shutdown_action_hook, do_action('shutdown'), WP_Hook->do_action, WP_Hook->apply_filters, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->Automattic\WooCommerce\Internal\BatchProcessing\{closure}, Automattic\WooCommerce\Internal\BatchProcessing\BatchProcessingController->remove_or_retry_failed_processors, call_user_func, as_has_scheduled_action, ActionScheduler_Store->query_action, ActionScheduler_DBStore->query_actions
